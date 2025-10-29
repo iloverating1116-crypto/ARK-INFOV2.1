@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STEAM ASE ARK TOOL</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+body {background-color: #1a1a2e; color: #fff; font-family: 'Arial', sans-serif; margin: 0;}
+.header {background: linear-gradient(to right, #6a0dad, #9b30ff, #6a0dad); padding: 20px; text-align: center; font-size: 2rem; font-weight: bold; box-shadow: 0 4px 10px #6a0dad;}
+.main {display: flex; height: calc(100vh - 80px);}
+.sidebar {background-color: #2c2c54; width: 280px; display: flex; flex-direction: column; padding: 10px; gap: 6px; overflow-y: auto;}
+.sidebar button {padding: 10px; border: none; border-radius: 6px; background-color: #3a3a7a; color: #fff; font-weight: bold; text-align: left; cursor: pointer; transition: 0.3s;}
+.sidebar button:hover {background-color: #6a0dad; box-shadow: 0 0 10px #6a0dad;}
+.content {flex-grow: 1; padding: 20px; overflow-y: auto; scroll-behavior: smooth;}
+.tab-content {display: none; animation: fadeIn 0.3s;}
+.tab-active {display: block;}
+@keyframes fadeIn {from {opacity:0;} to {opacity:1;}}
+a {color: #4facfe; text-decoration: underline; cursor: pointer;}
+.highlight {color: #4facfe; font-weight: bold;}
+img.zoomable {max-width: 100%; border-radius: 8px; margin: 5px 0; cursor: zoom-in; transition: 0.2s;}
+img.zoomable:hover {transform: scale(1.02);}
+#imgModal {display: none; position: fixed; z-index: 999; padding-top: 60px; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.9);}
+#imgModal img {margin: auto; display: block; max-width: 90%; max-height: 80%;}
+#imgModal span {position: absolute; top: 20px; right: 35px; color: #fff; font-size: 40px; font-weight: bold; cursor: pointer; transition: 0.3s;}
+#imgModal span:hover {color: #ff69b4;}
+.collapsible {background-color: #3a3a7a; color: white; cursor: pointer; padding: 10px; width: 100%; border: none; text-align: left; outline: none; font-weight: bold; margin-top:5px; border-radius: 6px;}
+.collapsible:hover {background-color: #6a0dad;}
+.content-collapsible {padding: 0 15px; display: none; overflow: hidden; background-color: #2c2c54; border-radius: 6px; margin-bottom:5px;}
+</style>
+</head>
+<body>
+
+<header class="header">STEAM ASE ARK TOOL</header>
+
+<div class="main">
+    <aside class="sidebar">
+        <button onclick="openTab('building')">📗〢Building</button>
+        <button onclick="openTab('raiding')">📗〢Raiding</button>
+        <button onclick="openTab('breeding')">📗〢Breeding</button>
+        <button onclick="openTab('helpful')">📗〢Helpful Stuff</button>
+        <button onclick="openTab('extrasteam')">📗〢Extra Steam Shit</button>
+        <button onclick="openTab('arkmap')">📗〢Ark map info</button>
+        <button onclick="openTab('defence')">📗〢DEFENCE</button>
+        <button onclick="openTab('ini')">💾📗〢INI</button>
+    </aside>
+
+    <section class="content">
+
+        <!-- BUILDING TAB -->
+        <div id="building" class="tab-content tab-active">
+            <h2>Building</h2>
+            <h3>Skele Tower</h3>
+            <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174440382.png?updatedAt=1761777886009" class="zoomable">
+            <h3>Astro Tower</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174532843.png?updatedAt=1761777938206" class="zoomable">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174556518.png?updatedAt=1761777962171" class="zoomable">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174627198.png?updatedAt=1761777992637" class="zoomable">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174650563.png?updatedAt=1761778015922" class="zoomable">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174721105.png?updatedAt=1761778046784" class="zoomable">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_174754495.png?updatedAt=1761778080237" class="zoomable">
+            </div>
+        </div>
+
+        <!-- RAIDING TAB -->
+        <div id="raiding" class="tab-content">
+            <h2>Raiding</h2>
+
+            <button class="collapsible">Turret Soak Time</button>
+            <div class="content-collapsible">
+                <p>Auto Turret | 1400 | 8,10 min</p>
+                <p>Heavy Turret | 5800 | 8,28 min</p>
+                <p>Tek Turret | 5000 | 14,27 min</p>
+            </div>
+
+            <button class="collapsible">Grapple Glitch</button>
+            <div class="content-collapsible">
+                <p>Get a Crossbow with Grappling Hooks. Grapple to the ground or anywhere. Hold Right Click [LT] and cut the grapple and STILL HOLD IT. Grapple to your target and release your Right click or [LT]. Equip Rocket Launcher and Shoot. The further your away from your Target the FASTER you get.</p>
+                <p><a href="https://www.youtube.com/watch?v=1ql7wBhl8GE" target="_blank">Youtube Tutorial</a></p>
+            </div>
+
+            <button class="collapsible">Turret Capping</button>
+            <div class="content-collapsible">
+                <p>When raiding enemies in a cave, place your own turrets to stop enemies from placing new turrets. Only do this when destroying turrets. Don't try turret capping while attacking towers.</p>
+            </div>
+
+            <button class="collapsible">C4 Chart</button>
+            <div class="content-collapsible">
+                <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_175254036.png?updatedAt=1761778379320" class="zoomable">
+            </div>
+
+            <button class="collapsible">Scouting</button>
+            <div class="content-collapsible">
+                <p>To scout bases: be in render, disconnect internet, walk into enemy base.</p>
+            </div>
+
+            <button class="collapsible">Platform Builds</button>
+            <div class="content-collapsible">
+                <p><a href="https://www.youtube.com/watch?v=w7HmyqOIHnQ" target="_blank">Quetzal Build</a></p>
+                <p><a href="https://www.youtube.com/watch?v=c4go8Rxr6nk" target="_blank">Racer Build</a></p>
+                <p><a href="https://www.youtube.com/watch?v=c4go8Rxr6nk" target="_blank">Plesio Build</a></p>
+            </div>
+
+            <button class="collapsible">Noglin + Rex/Tape Meta</button>
+            <div class="content-collapsible">
+                <p>Breed Rex/Tape with low HP stats. Use high level Noglin. Walk/fly in enemy turrets with Tek saddle. Walk out before Noglin timer runs out. Works for survivor turrets only. Tek saddles recommended.</p>
+            </div>
+        </div>
+
+        <!-- BREEDING TAB -->
+        <div id="breeding" class="tab-content">
+            <h2>Breeding</h2>
+            <h3>Floating Height</h3>
+            <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_175618660.png?updatedAt=1761778584225" class="zoomable">
+            
+            <button class="collapsible">Breeding Guide</button>
+            <div class="content-collapsible">
+                <p>How Should I Breed? ... (all your text)</p>
+            </div>
+
+            <button class="collapsible">Probability of Mutation</button>
+            <div class="content-collapsible">
+                <p>- The prob for at least one mutation IF BOTH parents have less than 20 Mutations is 7.31%</p>
+                <p>- The prob for at least one mutation IF ONE parent have less than 20 Mutations is 4.07%</p>
+                <p>- The prob for at least one mutation IF BOTH parents have more than 20 Mutations is 0%</p>
+                <p>- For 2 Mutations at the Time IF both parents have less than 20 Mutations is 4.07%</p>
+                <p>- For 3 Mutations at the Time IF both parents have less than 20 Mutations is 0.00156%</p>
+            </div>
+
+            <button class="collapsible">How You Should Start Breeding</button>
+            <div class="content-collapsible">
+                <p>Tame your dino, feed mutagen, breed with 0/0 breeders, etc ...</p>
+            </div>
+        </div>
+
+        <!-- HELPFUL STUFF TAB -->
+        <div id="helpful" class="tab-content">
+            <h2>Helpful Stuff</h2>
+            <h3>Gen 2 Biomes</h3>
+            <img src="https://ik.imagekit.io/00tcl4zqh/image_2025-10-29_175942736.png?updatedAt=1761778788698" class="zoomable">
+            <h3>Breeders</h3>
+            <p>Stego, Carbo, Tek Rex, Tape, Racer, Quetz, Desmo, Andrew, Megachelon, Carcha, Giga, Theri, Lightning Wyvern, Blood Wyvern, Void Wyvern, Shadows, Mantis, Pela, Pts, Owl, Tuso, Basilo, Thyla</p>
+        </div>
+
+        <!-- EXTRA STEAM SHIT -->
+        <div id="extrasteam" class="tab-content">
+            <h2>FOV Multiplier</h2>
+            <p>Go to ARK/ShooterGame/Saved/Config/WindowsNoEditor/GameUserSettings.ini. Put FOV Multiplier to 1.25 - 1.5</p>
+        </div>
+
+        <!-- ARK MAP INFO -->
+        <div id="arkmap" class="tab-content">
+            <h2>Ark Map Info</h2>
+            <p><a href="https://arktested.com/maps" target="_blank">https://arktested.com/maps</a></p>
+        </div>
+
+        <!-- DEFENCE -->
+        <div id="defence" class="tab-content">
+            <h2>DEFENCE</h2>
+            <button class="collapsible">Outside</button>
+            <div class="content-collapsible">
+                <p>Forest Titan: Pick Rider (Desmo), Impale (Stego), Tekbow, Mek, Wistle chelons at the feet, Bola</p>
+                <p>Chelon: Jop, Thyla, Tekbow, Break Box, Gate, TP Away</p>
+                <p>Racer: Jop, Thyla, Gate, Grav Nade, Break Box, Chain Bola, KO (Mantis)</p>
+            </div>
+
+            <button class="collapsible">Crouch Caves</button>
+            <div class="content-collapsible">
+                <p>Theris: Mantis, Narc Nades, C4 Trap, Bolas</p>
+                <p>Desmo: Dismount, Plant Y, Grav Nade, Bola, Net, Whip</p>
+                <p>Rex: Pick (Desmo), Grav Nade, Chain Bola, LI Monkey, Tek Bow/Rifle</p>
+                <p>Grapple Glitch: Plant Y, Grav Nade, Narc Nade, Grapple, KO, Theri, Tek Rifle, Bola</p>
+            </div>
+        </div>
+
+        <!-- INI -->
+        <div id="ini" class="tab-content">
+            <h2>💾 INI</h2>
+            <p><a href="https://ik.imagekit.io/00tcl4zqh/EveryArkINI.zip?updatedAt=1761779133531" target="_blank">Download EveryArkINI.zip</a></p>
+        </div>
+
+    </section>
+</div>
+
+<!-- Image Modal -->
+<div id="imgModal">
+    <span onclick="closeModal()">&times;</span>
+    <img id="modalImg" src="">
+</div>
+
+<script>
+function openTab(tabId){
+    document.querySelectorAll('.tab-content').forEach(tab=>{
+        tab.classList.remove('tab-active');
+    });
+    document.getElementById(tabId).classList.add('tab-active');
+}
+
+// Collapsible
+var coll = document.getElementsByClassName("collapsible");
+for (let i = 0; i < coll.length; i++) {
+  coll[i].addEventListener("click", function() {
+    this.classList.toggle("active");
+    var content = this.nextElementSibling;
+    content.style.display = content.style.display === "block" ? "none" : "block";
+  });
+}
+
+// Image modal zoom
+const modal = document.getElementById("imgModal");
+const modalImg = document.getElementById("modalImg");
+document.querySelectorAll('img.zoomable').forEach(img => {
+    img.addEventListener('click', ()=>{
+        modal.style.display = "block";
+        modalImg.src = img.src;
+    });
+});
+function closeModal(){ modal.style.display = "none"; }
+</script>
+
+</body>
+</html>
